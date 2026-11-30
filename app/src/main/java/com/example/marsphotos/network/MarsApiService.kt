@@ -1,6 +1,7 @@
 package com.example.marsphotos.network
 
 import retrofit2.Retrofit
+import com.example.marsphotos.model.MarsPhoto
 import retrofit2.http.GET
 
 
